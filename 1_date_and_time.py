@@ -1,3 +1,5 @@
+import datetime
+from datetime import datetime,date, timedelta
 """
 Домашнее задание №2
 
@@ -9,19 +11,23 @@
 """
 
 def print_days():
-    """
-    Эта функция вызывается автоматически при запуске скрипта в консоли
-    В ней надо заменить pass на ваш код
-    """
-    pass
+ 
+
+ dateNEW = date.today() 
+ dateNEW1 = date.today() - timedelta(days=-1) 
+ dateNEW30 = date.today() - timedelta (days= -30)
+ 
+ 
+ #date1 = datetime.strptime(dateNEW ,"%d/%m/%Y")
+ print(dateNEW)
+ print(dateNEW1)
+ print(dateNEW30)
 
 
 def str_2_datetime(date_string):
-    """
-    Эта функция вызывается автоматически при запуске скрипта в консоли
-    В ней надо заменить pass на ваш код
-    """
-    pass
+  
+  date_string = "01/01/20 12:10:03.234567"
+  objdate = datetime.strptime(date_string,"%d/%m/%y %H:%M:%S.%f")
 
 if __name__ == "__main__":
     print_days()

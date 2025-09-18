@@ -12,11 +12,21 @@
 """
 
 def main():
-    """
-    Эта функция вызывается автоматически при запуске скрипта в консоли
-    В ней надо заменить pass на ваш код
-    """
-    pass
+    with open (file = 'referat.txt', mode= 'r' , encoding = 'utf-8') as file1: 
+        content = file1.read()
+        content_len = len(content)
+        contect_replace = content.replace('.','!')
+        print(content)
+        print(content_len)
 
+        word_count = len(content.split())
+
+
+        print(contect_replace)
+
+
+
+    with open(file='referat_new.txt', mode= 'w', newline='',encoding= 'utf-8') as content_new:
+     content_new2 = content_new.write(contect_replace)
 if __name__ == "__main__":
     main()
